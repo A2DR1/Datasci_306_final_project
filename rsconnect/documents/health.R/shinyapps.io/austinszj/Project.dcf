@@ -1,0 +1,13 @@
+name: Project
+title: Project
+username: austinszj
+account: austinszj
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 16167638
+bundleId: 11231554
+url: https://austinszj.shinyapps.io/Project/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
+ignoredFiles: app.R
